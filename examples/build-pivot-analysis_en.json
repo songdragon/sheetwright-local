@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "skill": "build_pivot_analysis",
+  "source": {
+    "worksheet": "Sales Detail",
+    "table": "SalesData"
+  },
+  "destination": {
+    "worksheet": "Monthly Analysis",
+    "anchor": "A3",
+    "createWorksheetIfMissing": true
+  },
+  "pivot": {
+    "name": "MonthlySalesPivot",
+    "rows": ["Region", "Product"],
+    "columns": ["Month"],
+    "filters": ["Business Unit"],
+    "values": [
+      { "field": "Revenue", "aggregation": "sum" },
+      { "field": "Gross Margin", "aggregation": "average" }
+    ]
+  }
+}

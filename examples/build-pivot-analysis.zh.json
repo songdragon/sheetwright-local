@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "skill": "build_pivot_analysis",
+  "source": {
+    "worksheet": "销售明细",
+    "table": "SalesData"
+  },
+  "destination": {
+    "worksheet": "月度分析",
+    "anchor": "A3",
+    "createWorksheetIfMissing": true
+  },
+  "pivot": {
+    "name": "MonthlySalesPivot",
+    "rows": ["地区", "产品"],
+    "columns": ["月份"],
+    "filters": ["业务线"],
+    "values": [
+      { "field": "销售额", "aggregation": "sum" },
+      { "field": "毛利率", "aggregation": "average" }
+    ]
+  }
+}

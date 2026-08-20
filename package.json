@@ -1,0 +1,13 @@
+{
+  "name": "local-excel-ai-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first Excel operation agent core",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
